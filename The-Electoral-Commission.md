@@ -1,7 +1,7 @@
 
 
 # Description
-All indicators of OECD can be found from the [link](https://www.electoralcommission.org.uk/).
+All indicators of the Electoral Commission can be found from the [link](https://www.electoralcommission.org.uk/).
 
 ## Counties Involved
 1. a
